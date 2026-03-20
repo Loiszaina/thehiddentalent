@@ -1,0 +1,19 @@
+body {
+  background-color: #3a2a24;
+}
+
+.menu,
+h1 {
+  color: white;
+}
+
+.look {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.look img {
+  height: auto;
+  width: 100%;
+}
